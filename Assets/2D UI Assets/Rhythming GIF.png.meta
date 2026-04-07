@@ -1,0 +1,415 @@
+fileFormatVersion: 2
+guid: 1c6d3719589edcd4f959ad2a1d50d226
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5750282498158000300
+    second: Rhythming GIF_0
+  - first:
+      213: 8616821001794127264
+    second: Rhythming GIF_1
+  - first:
+      213: -8320551023440418790
+    second: Rhythming GIF_2
+  - first:
+      213: 2542943967972307569
+    second: Rhythming GIF_3
+  - first:
+      213: 943297101458287035
+    second: Rhythming GIF_4
+  - first:
+      213: -647636033073965876
+    second: Rhythming GIF_5
+  - first:
+      213: 3283862207495988016
+    second: Rhythming GIF_6
+  - first:
+      213: 1548739276609607919
+    second: Rhythming GIF_7
+  - first:
+      213: -8802832197359939022
+    second: Rhythming GIF_8
+  - first:
+      213: -8125013435530088234
+    second: Rhythming GIF_9
+  - first:
+      213: -2272444868728938140
+    second: Rhythming GIF_10
+  - first:
+      213: -6578076655784359733
+    second: Rhythming GIF_11
+  - first:
+      213: -8074311634560820737
+    second: Rhythming GIF_12
+  - first:
+      213: 1410127427512024536
+    second: Rhythming GIF_13
+  - first:
+      213: 9103432648049936283
+    second: Rhythming GIF_14
+  - first:
+      213: 3111287830400420895
+    second: Rhythming GIF_15
+  - first:
+      213: 307629010167297271
+    second: Rhythming GIF_16
+  - first:
+      213: -4850600278200477394
+    second: Rhythming GIF_17
+  - first:
+      213: -4145536203725322320
+    second: Rhythming GIF_18
+  - first:
+      213: -2613014760044905409
+    second: Rhythming GIF_19
+  - first:
+      213: 2765318077070550221
+    second: Rhythming GIF_20
+  - first:
+      213: -154335911819453478
+    second: Rhythming GIF_21
+  - first:
+      213: 8580600191441383042
+    second: Rhythming GIF_22
+  - first:
+      213: 1195618017773391056
+    second: Rhythming GIF_23
+  - first:
+      213: 6838005652225110263
+    second: Rhythming GIF_24
+  - first:
+      213: -1682066866670851171
+    second: Rhythming GIF_25
+  - first:
+      213: 1684330251082332251
+    second: Rhythming GIF_26
+  - first:
+      213: 1519454592502923882
+    second: Rhythming GIF_27
+  - first:
+      213: -6407585366160112968
+    second: Rhythming GIF_28
+  - first:
+      213: -2494087898510465331
+    second: Rhythming GIF_29
+  - first:
+      213: -813903457706010524
+    second: Rhythming GIF_30
+  - first:
+      213: -7011669329873225128
+    second: Rhythming GIF_31
+  - first:
+      213: 3585655041156692507
+    second: Rhythming GIF_32
+  - first:
+      213: -1382685881861637748
+    second: Rhythming GIF_33
+  - first:
+      213: -2557431343112899643
+    second: Rhythming GIF_34
+  - first:
+      213: 6099848315562465662
+    second: Rhythming GIF_35
+  - first:
+      213: -2631169055348689352
+    second: Rhythming GIF_36
+  - first:
+      213: -4116529595248363308
+    second: Rhythming GIF_37
+  - first:
+      213: -1658377609103577523
+    second: Rhythming GIF_38
+  - first:
+      213: -932720805659626729
+    second: Rhythming GIF_39
+  - first:
+      213: 5087157051975894826
+    second: Rhythming GIF_40
+  - first:
+      213: -8649042787196836799
+    second: Rhythming GIF_41
+  - first:
+      213: 2305708975536463168
+    second: Rhythming GIF_42
+  - first:
+      213: 322460818983418196
+    second: Rhythming GIF_43
+  - first:
+      213: 5554295016923983617
+    second: Rhythming GIF_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rhythming GIF_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4578523c884e230b0800000000000000
+      internalID: -5750282498158000300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_1
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a580191c09159770800000000000000
+      internalID: 8616821001794127264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_2
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a182258ade6778c80800000000000000
+      internalID: -8320551023440418790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_3
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17236b6d01a5a4320800000000000000
+      internalID: 2542943967972307569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_4
+      rect:
+        serializedVersion: 2
+        x: 4040
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59246396a194969448ead1a351b321e3
+      internalID: 943297101458287035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_5
+      rect:
+        serializedVersion: 2
+        x: 5050
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e8759e59feb99e46aaab84d04e22dca
+      internalID: -647636033073965876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rhythming GIF_6
+      rect:
+        serializedVersion: 2
+        x: 6060
+        y: 1
+        width: 1010
+        height: 1090
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf09de76f18df5f4098fcd382b2ac67d
+      internalID: 3283862207495988016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 56fde2e0be8ccff469d3fb68d3b16b46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1010.0,"y":1090.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Rhythming GIF_0: -5750282498158000300
+      Rhythming GIF_1: 8616821001794127264
+      Rhythming GIF_2: -8320551023440418790
+      Rhythming GIF_3: 2542943967972307569
+      Rhythming GIF_4: 943297101458287035
+      Rhythming GIF_5: -647636033073965876
+      Rhythming GIF_6: 3283862207495988016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

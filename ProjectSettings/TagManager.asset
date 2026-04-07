@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Activator
+  - AccuracyText
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Notes - Rhythm UI
+  - 'Base '
+  - background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: base1
+    uniqueID: 3198208515
+    locked: 0
+  - name: Notes
+    uniqueID: 2192691423
+    locked: 0
+  - name: Fish
+    uniqueID: 219564621
+    locked: 0
+  m_RenderingLayers:
+  - Default
